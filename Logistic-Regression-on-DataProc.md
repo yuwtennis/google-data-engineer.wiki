@@ -4,7 +4,7 @@ This page is a note from the book which is about Logistic Regression.
 
 ## Tutorials
 
-### General model construction
+### Model construction
 
 1. Data Preparation using dataset in BigQuery
 
